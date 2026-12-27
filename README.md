@@ -71,3 +71,7 @@ Acurácia no conjunto de teste:
 - Os hiperparâmetros são comparados diretamente no conjunto de teste, sem validação cruzada nem conjunto de validação; os melhores valores tendem a ser otimistas. Com 500 amostras, 0,2 ponto percentual corresponde a uma única imagem.
 - Na variação de `k`, os pesos são por distância (`weights="distance"`): cada amostra de treino é vizinha de si mesma, e por isso a acurácia de treino é sempre 100 %.
 - Nas linhas do Random Forest com poucas árvores, a coluna OOB não é confiável (o scikit-learn emite um aviso).
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
