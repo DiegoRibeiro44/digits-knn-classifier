@@ -15,7 +15,6 @@ from sklearn.svm import LinearSVC
 from sklearn.naive_bayes import MultinomialNB
 from sklearn.linear_model import LogisticRegression
 import matplotlib.pyplot as plt
-import sys
 import numpy as np
 import pandas as pd
 from pathlib import Path
@@ -135,8 +134,6 @@ acuracia = acertos / total
 print("Acurácia  = %4.1f %%" % (100*acuracia))
 print("Taxa Erro = %4.1f %%" % (100*(1-acuracia)))
 
-sys.exit()
-
 matriz_de_confusao = confusion_matrix(y_resposta_teste, y_teste)
 print('Matriz de Confusao:\n\n', matriz_de_confusao)
 
@@ -248,8 +245,6 @@ for c in [.0050, .0052, .0054, .0056, .0058,
         "%6.1f" % (100*acuracia_teste)
     )
 
-sys.exit()
-
 # -------------------------------------------------------------------------------
 # CLASSIFICADOR BAYESIANO INGÊNUO
 # -------------------------------------------------------------------------------
@@ -289,8 +284,6 @@ y_resposta_teste = classificador.predict(x_teste)
 acuracia_teste = accuracy_score(y_resposta_teste, y_teste)
 
 print("%6.1f" % (100*acuracia_teste))
-
-sys.exit()
 
 # -------------------------------------------------------------------------------
 # CLASSIFICADOR LINEAR SVC
@@ -472,8 +465,6 @@ for d in range(2, 21):
         "%6.1f" % (100*acuracia_treino),
         "%6.1f" % (100*acuracia_teste)
     )
-
-sys.exit()
 
 
 # -------------------------------------------------------------------------------
