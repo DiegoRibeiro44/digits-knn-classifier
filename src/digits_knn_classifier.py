@@ -7,7 +7,7 @@
 # ------------------------------------------------------------------------------
 
 from sklearn.naive_bayes import GaussianNB, BernoulliNB
-# import tensorflow as tf
+import tensorflow as tf
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.svm import SVC
