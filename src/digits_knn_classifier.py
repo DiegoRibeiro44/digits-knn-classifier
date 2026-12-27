@@ -134,7 +134,7 @@ acuracia = acertos / total
 print("Acurácia  = %4.1f %%" % (100*acuracia))
 print("Taxa Erro = %4.1f %%" % (100*(1-acuracia)))
 
-matriz_de_confusao = confusion_matrix(y_resposta_teste, y_teste)
+matriz_de_confusao = confusion_matrix(y_teste, y_resposta_teste)
 print('Matriz de Confusao:\n\n', matriz_de_confusao)
 
 
@@ -476,8 +476,8 @@ print("CLASSIFICADOR COM RANDOM FOREST:")
 print(' ')
 
 
-print("\n  N TREINO  TESTE   ERRO")
-print(" -- ------ ------ ------")
+print("\n  N TREINO  TESTE   ERRO    OOB")
+print(" -- ------ ------ ------ ------")
 
 for k in range(5, 201, 5):
 
