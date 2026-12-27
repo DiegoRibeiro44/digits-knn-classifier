@@ -229,7 +229,7 @@ for c in [.0050, .0052, .0054, .0056, .0058,
           .0060, .0062, .0064, .0066, .0068, .0070,
           ]:
 
-    classificador = LogisticRegression(penalty='l2', C=c, max_iter=100000)
+    classificador = LogisticRegression(C=c, max_iter=100000)
     classificador = classificador.fit(x_treino, y_treino)
 
     y_resposta_treino = classificador.predict(x_treino)
